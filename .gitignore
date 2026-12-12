@@ -1,0 +1,37 @@
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+
+# Backend
+task-management-api/target/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Archive files
+*.zip
+*.rar
+*.7z
+
+# Local Java practice files - not part of the project
+task-management-api/src/main/resources/static/
+task-management-api/src/main/resources/tempCodeRunnerFile.java
+
+# Local Java practice files - not part of the project
+task-management-api/src/main/resources/static/
