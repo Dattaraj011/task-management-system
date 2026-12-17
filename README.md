@@ -20,6 +20,7 @@ A full-stack Task Management System that helps users organize, manage, and track
 ## Tech Stack
 
 ### Backend
+
 - Java 17
 - Spring Boot
 - Spring Security
@@ -31,6 +32,7 @@ A full-stack Task Management System that helps users organize, manage, and track
 - Swagger / OpenAPI
 
 ### Frontend
+
 - React
 - TypeScript
 - Vite
@@ -42,6 +44,7 @@ A full-stack Task Management System that helps users organize, manage, and track
 - React Testing Library
 
 ### Tools and Technologies
+
 - Git and GitHub
 - Docker and Docker Compose
 - IntelliJ IDEA
@@ -150,11 +153,11 @@ This starts the MySQL database, Spring Boot backend, and React frontend.
 
 ### 5. Access the application
 
-| Service | URL |
-|---|---|
-| Frontend | http://localhost:3000 |
-| Backend API | http://localhost:8080 |
-| Swagger UI | http://localhost:8080/swagger-ui/index.html |
+| Service     | URL                                         |
+| ----------- | ------------------------------------------- |
+| Frontend    | http://localhost:3000                       |
+| Backend API | http://localhost:8080                       |
+| Swagger UI  | http://localhost:8080/swagger-ui/index.html |
 
 ### 6. Stop the application
 
@@ -168,20 +171,20 @@ The database volume is retained when you use this command.
 
 ### Authentication
 
-| Method | Endpoint | Description |
-|---|---|---|
-| POST | `/auth/register` | Register a new user |
-| POST | `/auth/login` | Authenticate a user |
+| Method | Endpoint         | Description         |
+| ------ | ---------------- | ------------------- |
+| POST   | `/auth/register` | Register a new user |
+| POST   | `/auth/login`    | Authenticate a user |
 
 ### Tasks
 
-| Method | Endpoint | Description |
-|---|---|---|
-| GET | `/tasks` | Retrieve the authenticated user's tasks |
-| GET | `/tasks/{id}` | Retrieve a task by ID |
-| POST | `/tasks` | Create a new task |
-| PUT | `/tasks/{id}` | Update a task |
-| DELETE | `/tasks/{id}` | Delete a task |
+| Method | Endpoint      | Description                             |
+| ------ | ------------- | --------------------------------------- |
+| GET    | `/tasks`      | Retrieve the authenticated user's tasks |
+| GET    | `/tasks/{id}` | Retrieve a task by ID                   |
+| POST   | `/tasks`      | Create a new task                       |
+| PUT    | `/tasks/{id}` | Update a task                           |
+| DELETE | `/tasks/{id}` | Delete a task                           |
 
 Protected task endpoints require a valid JWT in the Authorization header.
 
@@ -226,15 +229,19 @@ npm run build
 ## Screenshots
 
 ### Dashboard
+
 ![Task Management Dashboard](screenshots/dashboard.png)
 
 ### Task Management
+
 ![Task Management Page](screenshots/tasks.png)
 
 ### Login
+
 ![Login Page](screenshots/login.png)
 
 ### Registration
+
 ![Registration Page](screenshots/register.png)
 
 ## Author
