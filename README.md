@@ -1,11 +1,19 @@
-# Task Management System
+# Full Stack Task Management System
 
 A full-stack Task Management System that helps users organize, manage, and track their daily tasks. The application provides secure authentication and allows each user to manage their own tasks.
+
+## Live Demo
+
+The application is deployed on Railway.
+
+- **Frontend:** https://merry-stillness-production-39676537.up.railway.app
+- **Backend API:** https://task-management-system-production-f19c2fb4.up.railway.app
+- **Swagger API Documentation:** https://task-management-system-production-f19c2fb4.up.railway.app/swagger-ui/index.html
 
 ## Features
 
 - User registration and login
-- Secure password encryption using BCrypt
+- Secure password hashing using BCrypt
 - JWT-based authentication and authorization
 - Create, read, update, and delete tasks
 - Search tasks by title
@@ -33,7 +41,7 @@ A full-stack Task Management System that helps users organize, manage, and track
 
 ### Frontend
 
-- React
+- React 19
 - TypeScript
 - Vite
 - Tailwind CSS
@@ -47,6 +55,7 @@ A full-stack Task Management System that helps users organize, manage, and track
 
 - Git and GitHub
 - Docker and Docker Compose
+- Railway
 - IntelliJ IDEA
 - Visual Studio Code
 - Postman / Swagger UI
@@ -65,7 +74,7 @@ The frontend communicates with the backend through REST APIs.
 
 ## Authentication and Security
 
-- Passwords are encrypted using BCrypt.
+- Passwords are hashed using BCrypt.
 - JWT tokens are generated after successful login.
 - Protected API endpoints require a valid JWT.
 - Each user can access and manage only their own tasks.
@@ -103,6 +112,7 @@ task-management-api/
 │   ├── Dockerfile
 │   └── pom.xml
 │
+├── screenshots/
 ├── docker-compose.yml
 ├── .env.example
 ├── .gitignore
@@ -219,12 +229,17 @@ npm run test
 npm run build
 ```
 
-## Future Improvements
+## Deployment
 
-- Deploy the application to a cloud platform.
-- Add automated CI/CD workflows.
-- Improve the user interface and user experience.
-- Add additional task management features.
+The application is deployed on Railway using separate services.
+
+- **Frontend:** React application served using Nginx.
+- **Backend:** Spring Boot REST API.
+- **Database:** MySQL.
+
+Docker is used to package the frontend and backend applications.
+
+Environment variables are configured in Railway for database connectivity, JWT authentication, and frontend-backend communication.
 
 ## Screenshots
 
@@ -244,11 +259,19 @@ npm run build
 
 ![Registration Page](screenshots/register.png)
 
+## Future Improvements
+
+- Implement automated CI/CD workflows.
+- Add task due dates and reminders.
+- Introduce task priority management.
+- Add pagination for large task lists.
+- Improve dashboard analytics and reporting.
+
 ## Author
 
-**Dattaraj**
+Dattaraj
 
-GitHub: [Dattaraj011](https://github.com/Dattaraj011)
+- GitHub: https://github.com/Dattaraj011
 
 ---
 
