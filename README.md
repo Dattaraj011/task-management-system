@@ -223,6 +223,20 @@ npm run build
 - Improve the user interface and user experience.
 - Add additional task management features.
 
+## Screenshots
+
+### Dashboard
+![Task Management Dashboard](screenshots/dashboard.png)
+
+### Task Management
+![Task Management Page](screenshots/tasks.png)
+
+### Login
+![Login Page](screenshots/login.png)
+
+### Registration
+![Registration Page](screenshots/register.png)
+
 ## Author
 
 **Dattaraj**
